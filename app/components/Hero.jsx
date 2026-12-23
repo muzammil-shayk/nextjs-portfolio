@@ -240,8 +240,7 @@ const Hero = () => {
           </h1>
           <div className="hero-intro mt-5 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
             <p className="hero-fade max-w-md text-base [@media(max-height:700px)]:hidden text-paper/85 sm:text-lg">
-              {site.summary} Next.js, React Native, Electron and Node.js, with
-              AI-assisted workflows.
+              {site.summary}
             </p>
             <div className="hero-fade flex flex-wrap gap-3">
               <a

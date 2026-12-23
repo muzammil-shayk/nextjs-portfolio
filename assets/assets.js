@@ -13,12 +13,13 @@ export const site = {
   location: 'Lahore, Pakistan',
   availability: 'Available for work',
   openTo:
-    "I'm open to internships, part-time and junior roles that fit alongside my studies, remote or on-site in Lahore.",
+    'Open to internships, part-time and junior roles, remote or on-site in Lahore.',
   workModes: 'Remote or on-site in Lahore',
   github: 'https://github.com/muzammil-shayk',
   linkedin: 'https://www.linkedin.com/in/muhammad-muzammil-8771a4309/',
   cv: '/MuzammilCV.pdf',
-  summary: 'I build apps for the web, your phone and your desktop.',
+  summary:
+    'Full-stack engineer building web, mobile and desktop applications with Next.js, React Native, Electron and Node.js.',
 };
 
 export const hireHref = `mailto:${site.email}?subject=${encodeURIComponent(
@@ -151,9 +152,9 @@ export const serviceData = [
       'Electron apps for Windows and macOS, with installers and auto-update through GitHub Actions.',
   },
   {
-    title: 'AI-assisted builds',
+    title: 'AI integration',
     description:
-      'Features that call AI APIs only when the user asks, and a workflow where coding agents draft and I do the review, tests and release.',
+      'Adding AI features such as summaries to web and mobile apps, using APIs like Gemini and Hugging Face.',
   },
 ];
 
@@ -161,6 +162,10 @@ export const infoList = [
   {
     title: 'Languages',
     description: 'JavaScript, TypeScript, C++, C#, SQL',
+  },
+  {
+    title: 'Foundations',
+    description: 'Data structures, OOP, database design, API design',
   },
   {
     title: 'Frontend',

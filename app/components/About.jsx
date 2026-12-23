@@ -73,27 +73,30 @@ const About = () => {
           </h2>
           <div className="mt-10 max-w-2xl space-y-6 text-lg leading-relaxed sm:text-xl">
             <p>
-              I&apos;m Muzammil, a full-stack engineer in Lahore. I study
-              Computer Science at UMT Lahore (BS, 2023 to now, CGPA 3.50) and
-              interned as a software engineer at Greyloops (on-site, Johar Town,
-              Lahore) in 2025, on MERN and Next.js apps.
+              I&apos;m Muzammil, a full-stack engineer based in Lahore. I build
+              web, mobile and desktop applications, and I work across the
+              frontend, backend and deployment.
             </p>
             <p>
-              I like products that get all the way out the door. A review
-              platform with a site and a phone app on one API, built with
-              friends. A desktop reader with its own release pipeline,
-              co-developed. A file-sharing site that deletes everything after
-              five minutes. I work on the backend, the screens and the build
-              that ships them.
+              Most recently I built an online store for a client, including
+              checkout, order tracking, stock management and an admin panel. In
+              2025 I interned as a software engineer at Greyloops, working on
+              MERN and Next.js applications.
             </p>
             <p>
-              I use AI coding tools every day, and I read and test what they
-              write. They make me faster; they do not replace checking.
+              My other projects include Byters, a restaurant review platform
+              with a website and mobile app, built with a team; Marginalia, a
+              co-developed desktop app for reading and annotating documents; and
+              AirBeam, an end-to-end encrypted file sharing service.
             </p>
             <p>
-              Outside code: I have built and repaired more than a dozen PCs for
-              friends and local clients, and I like indie games and good cafes
-              in Lahore.
+              I started programming with C++ and have a solid foundation in data
+              structures, databases and API design. I use AI-assisted tools in
+              my daily workflow and review and test the code they produce.
+            </p>
+            <p>
+              I am completing my BS in Computer Science at UMT Lahore. Outside
+              of work, I build and repair PCs and enjoy indie games.
             </p>
           </div>
 
