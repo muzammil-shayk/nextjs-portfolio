@@ -46,12 +46,23 @@ export const chapters = [
 // optional: a card with neither shows `note` (default "Private build").
 export const workData = [
   {
+    title: 'Zevora',
+    problem:
+      'An online jewellery store in Pakistan needs cash-on-delivery orders that are easy to track and manage.',
+    platform: 'Web · Client work',
+    summary:
+      'Built solo for a client: cash-on-delivery checkout with delivery fees by city, order tracking and emails, an admin panel for stock and bundles, and automated tests.',
+    stack: ['Next.js', 'React', 'TypeScript', 'Redis', 'GitHub Actions'],
+    bgImage: '/work/zevora.svg',
+    link: 'https://zevorastores.com',
+  },
+  {
     title: 'Marginalia',
     problem:
       'Reading and annotating across PDF, EPUB, DOCX and TXT usually means several apps.',
     platform: 'Desktop · Co-developed',
     summary:
-      'Co-developed one desktop app to read and mark up PDF, EPUB, DOCX and TXT, with notes export, backups and self-updates. Released through v2.6.0.',
+      'Co-developed one desktop app to read and mark up PDF, EPUB, DOCX and TXT, with notes export and backups. Updates itself on Windows; released through v3.0.2.',
     stack: ['Electron', 'React', 'TypeScript', 'Vite', 'GitHub Actions'],
     bgImage: '/work/marginalia.svg',
     link: 'https://github.com/muzammil-shayk/Marginalia/releases/latest',
@@ -85,7 +96,7 @@ export const workData = [
       'Sending a file to someone nearby should not need accounts or chat apps.',
     platform: 'Web · Full stack',
     summary:
-      'Send up to 10 files with a key or QR code, no account, then download them as one ZIP. Everything deletes after 5 minutes.',
+      'Send files, a folder or text with a key, link or QR code, no account. Encrypted in the browser with AES-256-GCM, and it expires after 5 minutes.',
     stack: ['React', 'Express', 'MongoDB GridFS', 'Tailwind'],
     bgImage: '/work/airbeam.svg',
     link: 'https://airbeam.onrender.com/',

@@ -192,7 +192,7 @@ const Work = () => {
               Latest builds
             </h2>
             <p className="max-w-sm text-lg">
-              Eight builds across web, mobile, desktop and games, from file
+              Nine builds across web, mobile, desktop and games, from file
               sharing to a handwriting renderer.
               <span className="mt-4 block text-muted lg:hidden">
                 Swipe to browse, or use the arrows below.
